@@ -3,7 +3,7 @@ def find_largest(numbers):
     for number in numbers:
         if number > largest:
             largest = number
-            return largest
+    return largest
 
 
 def remove_duplicates(items):
@@ -11,7 +11,7 @@ def remove_duplicates(items):
     for item in items:
         if item not in unique_items:
             unique_items.append(item)
-            return unique_items
+    return unique_items
 
 
 def get_first_n_items(items, amount):
@@ -23,7 +23,7 @@ def count_occurrences(items, target):
     for item in items:
         if item == target:
             count += 1
-            return count
+    return count
 
 
 def reverse_list(items):
