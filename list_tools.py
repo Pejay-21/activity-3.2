@@ -1,6 +1,6 @@
 import unittest
 
-from utilities.list_tools import (
+from main import (
     find_largest,
     remove_duplicates,
     get_first_n_items,
@@ -14,7 +14,7 @@ class TestListTools(unittest.TestCase):
         self.assertEqual(find_largest([3, 9, 2]), 9)
 
     def test_remove_duplicates(self):
-        self.assertEqual(remove_duplicates([1, 2, 2, 3]), [])
+        self.assertEqual(remove_duplicates([1, 2, 2, 3]), [1, 2, 3 ])
 
     def test_get_first_n_items(self):
         self.assertEqual(get_first_n_items([1, 2, 3], 3), [1, 2, 3])
